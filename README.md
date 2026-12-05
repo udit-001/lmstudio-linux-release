@@ -53,5 +53,5 @@ To automate updates for your LM Studio AppImage on Linux, use [Gear Lever](https
 These URLs will allow automatic fetching of the latest releases. For more detailed instructions, refer to the [update guide](https://mijorus.it/posts/gearlever/update-url-info/).
 
 ## 📅 Release Status
-- **⏳ Last Released On**: 2026-11-26 07:11:17 UTC
-- **🔄 Last Run**: 2026-12-04 00:02:01 UTC
+- **⏳ Last Released On**: 2026-12-05 06:26:46 UTC
+- **🔄 Last Run**: 2026-12-05 06:26:46 UTC
